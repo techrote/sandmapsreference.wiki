@@ -1,11 +1,13 @@
 # Coastal
+
+Batch 1 historical classification. [Current gallery](https://techrote.github.io/sandmapsreference/).
 [Search within this category](https://techrote.github.io/sandmapsreference/?theme=coastal)
 
 ### image-0104
 
 **Porous Reef Lagoons**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/porous_reef_lagoons-limestone_marsh-bright_mist.png" alt="Porous Reef Lagoons" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/porous_reef_lagoons-limestone_marsh-bright_mist.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/porous_reef_lagoons-limestone_marsh-bright_mist.png" alt="Porous Reef Lagoons" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/porous_reef_lagoons-limestone_marsh-bright_mist.png)
 
 A pale honeycombed rock arch and rooted ledges enclose a small pool under a tree canopy.
 
@@ -15,7 +17,7 @@ A pale honeycombed rock arch and rooted ledges enclose a small pool under a tree
 
 **Porous Reef Lagoons**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/porous_reef_lagoons-root_causeway-sunlit_calm.png" alt="Porous Reef Lagoons" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/porous_reef_lagoons-root_causeway-sunlit_calm.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/porous_reef_lagoons-root_causeway-sunlit_calm.png" alt="Porous Reef Lagoons" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/porous_reef_lagoons-root_causeway-sunlit_calm.png)
 
 A long knotted root bridge crosses a low wetland between small arched islands and scattered trees.
 
@@ -25,7 +27,7 @@ A long knotted root bridge crosses a low wetland between small arched islands an
 
 **Rootwater Crossings**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/rootwater_crossings-marsh_rootways-humid_stillness.png" alt="Rootwater Crossings" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/rootwater_crossings-marsh_rootways-humid_stillness.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/rootwater_crossings-marsh_rootways-humid_stillness.png" alt="Rootwater Crossings" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/rootwater_crossings-marsh_rootways-humid_stillness.png)
 
 A broad-rooted tree stands over connected marsh pools; low natural bridges join grassy banks and a hollowed outcrop.
 
@@ -35,7 +37,7 @@ A broad-rooted tree stands over connected marsh pools; low natural bridges join 
 
 **Rootwater Crossings**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/rootwater_crossings-root_bridges-misty_tranquillity.png" alt="Rootwater Crossings" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/rootwater_crossings-root_bridges-misty_tranquillity.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/rootwater_crossings-root_bridges-misty_tranquillity.png" alt="Rootwater Crossings" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/rootwater_crossings-root_bridges-misty_tranquillity.png)
 
 A gnarled tree sends long roots across a still wetland toward tiered grassy banks under a pale green haze.
 
@@ -45,7 +47,7 @@ A gnarled tree sends long roots across a still wetland toward tiered grassy bank
 
 **Rootwater Crossings**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/rootwater_crossings-root_marsh-humid_quiet.png" alt="Rootwater Crossings" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/rootwater_crossings-root_marsh-humid_quiet.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/rootwater_crossings-root_marsh-humid_quiet.png" alt="Rootwater Crossings" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/rootwater_crossings-root_marsh-humid_quiet.png)
 
 A sprawling tree and exposed roots frame a shallow marsh, with earthen shelves and small tunnel-like gaps.
 
@@ -55,7 +57,7 @@ A sprawling tree and exposed roots frame a shallow marsh, with earthen shelves a
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_arch-quiet_distance.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_arch-quiet_distance.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_arch-quiet_distance.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_arch-quiet_distance.png)
 
 A small stone bridge spans the left side of a broad basin beneath a high, terraced chalk wall.
 
@@ -65,7 +67,7 @@ A small stone bridge spans the left side of a broad basin beneath a high, terrac
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_basin-distant_calm.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_basin-distant_calm.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_basin-distant_calm.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_basin-distant_calm.png)
 
 A broad channel curves between a low left arch and a massive pale cliff with several cave openings.
 
@@ -75,7 +77,7 @@ A broad channel curves between a low left arch and a massive pale cliff with sev
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_bridge-quiet_open_air.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_bridge-quiet_open_air.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_bridge-quiet_open_air.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_bridge-quiet_open_air.png)
 
 A pale limestone headland rises at right above shallow water; a narrow natural arch reaches from the left shelf toward it.
 
@@ -85,7 +87,7 @@ A pale limestone headland rises at right above shallow water; a narrow natural a
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_caverns-muted_solitude.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_caverns-muted_solitude.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_caverns-muted_solitude.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_caverns-muted_solitude.png)
 
 A steep, banded chalk wall with ledges and several dark chambers borders a narrow tide pool.
 
@@ -95,7 +97,7 @@ A steep, banded chalk wall with ledges and several dark chambers borders a narro
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_headland-cool_hush.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_headland-cool_hush.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_headland-cool_hush.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_headland-cool_hush.png)
 
 A long low arch at left approaches a tall, orange-banded chalk headland with dark undercuts at right.
 
@@ -105,7 +107,7 @@ A long low arch at left approaches a tall, orange-banded chalk headland with dar
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_overhang-open_solitude.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_overhang-open_solitude.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_overhang-open_solitude.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_overhang-open_solitude.png)
 
 A tall terraced cliff dominates the right, with a small distant arch and scattered water along the base.
 
@@ -115,7 +117,7 @@ A tall terraced cliff dominates the right, with a small distant arch and scatter
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_ravine-bright_isolation.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_ravine-bright_isolation.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_ravine-bright_isolation.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_ravine-bright_isolation.png)
 
 A low natural bridge and a tall layered headland face one another across a shallow ravine.
 
@@ -125,7 +127,7 @@ A low natural bridge and a tall layered headland face one another across a shall
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_shelves-cool_solitude.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_shelves-cool_solitude.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_shelves-cool_solitude.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_shelves-cool_solitude.png)
 
 A high white cliff with rust bands and two low openings overlooks a broken left-hand arch and shallow water.
 
@@ -135,7 +137,7 @@ A high white cliff with rust bands and two low openings overlooks a broken left-
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_shore-quiet_gray.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-chalk_shore-quiet_gray.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_shore-quiet_gray.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-chalk_shore-quiet_gray.png)
 
 A low stream and natural bridge lead toward a pale, grass-topped escarpment with a small cave at its base.
 
@@ -145,7 +147,7 @@ A low stream and natural bridge lead toward a pale, grass-topped escarpment with
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-cliff_arch-stormy_quiet.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-cliff_arch-stormy_quiet.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-cliff_arch-stormy_quiet.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-cliff_arch-stormy_quiet.png)
 
 A wide, dark inlet sits beneath a sheer rust-and-chalk escarpment, with a natural bridge at far left.
 
@@ -155,7 +157,7 @@ A wide, dark inlet sits beneath a sheer rust-and-chalk escarpment, with a natura
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-eroded_cliffs-pale_stillness.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-eroded_cliffs-pale_stillness.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-eroded_cliffs-pale_stillness.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-eroded_cliffs-pale_stillness.png)
 
 A broad chalk outcrop with undercut shelves and small arches sits above a narrow strip of water.
 
@@ -165,7 +167,7 @@ A broad chalk outcrop with undercut shelves and small arches sits above a narrow
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-layered_caverns-cool_solitude.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-layered_caverns-cool_solitude.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-layered_caverns-cool_solitude.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-layered_caverns-cool_solitude.png)
 
 A stepped white cliff with orange seams and several dark openings faces a broken low shelf across water.
 
@@ -175,7 +177,7 @@ A stepped white cliff with orange seams and several dark openings faces a broken
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-layered_inlet-quiet_overcast.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-layered_inlet-quiet_overcast.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-layered_inlet-quiet_overcast.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-layered_inlet-quiet_overcast.png)
 
 A broad chalk cliff with an arching recess rises from a narrow pool; the opposite shore is low and broken.
 
@@ -185,7 +187,7 @@ A broad chalk cliff with an arching recess rises from a narrow pool; the opposit
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-ochre_headland-stormy_solitude.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-ochre_headland-stormy_solitude.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-ochre_headland-stormy_solitude.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-ochre_headland-stormy_solitude.png)
 
 A central terraced headland with warm horizontal strata and a dark basal arch divides a shallow inlet.
 
@@ -195,7 +197,7 @@ A central terraced headland with warm horizontal strata and a dark basal arch di
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-sea_caverns-hushed_isolation.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-sea_caverns-hushed_isolation.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-sea_caverns-hushed_isolation.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-sea_caverns-hushed_isolation.png)
 
 A tall isolated chalk stack with two base openings stands beside a low, arching shelf and rippling water.
 
@@ -205,7 +207,7 @@ A tall isolated chalk stack with two base openings stands beside a low, arching 
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-sea_caves-somber_quiet.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-sea_caves-somber_quiet.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-sea_caves-somber_quiet.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-sea_caves-somber_quiet.png)
 
 A sheer chalk stack with a short ladder and dark undercuts dominates a narrow rocky shoreline.
 
@@ -215,7 +217,7 @@ A sheer chalk stack with a short ladder and dark undercuts dominates a narrow ro
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-shoreline_arch-soft_stillness.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-shoreline_arch-soft_stillness.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-shoreline_arch-soft_stillness.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-shoreline_arch-soft_stillness.png)
 
 A broken arch-like shelf at left leads toward a high cutaway cliff with dark recesses.
 
@@ -225,7 +227,7 @@ A broken arch-like shelf at left leads toward a high cutaway cliff with dark rec
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-strata_inlet-overcast_quiet.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-strata_inlet-overcast_quiet.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-strata_inlet-overcast_quiet.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-strata_inlet-overcast_quiet.png)
 
 A long, low rocky inlet leads to a large tiered cliff with a single dark arch near its base.
 
@@ -235,7 +237,7 @@ A long, low rocky inlet leads to a large tiered cliff with a single dark arch ne
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-tidal_arches-quiet_expansive.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-tidal_arches-quiet_expansive.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-tidal_arches-quiet_expansive.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-tidal_arches-quiet_expansive.png)
 
 A broad pale basin opens between a low rock arch on the left and a high cave-pocked cliff on the right.
 
@@ -245,7 +247,7 @@ A broad pale basin opens between a low rock arch on the left and a high cave-poc
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-tidal_passage-overcast_stillness.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-tidal_passage-overcast_stillness.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-tidal_passage-overcast_stillness.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-tidal_passage-overcast_stillness.png)
 
 A low, broken arch connects dark shelves at left while a pale terraced headland rises across the water.
 
@@ -255,7 +257,7 @@ A low, broken arch connects dark shelves at left while a pale terraced headland 
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-twin_cliffs-windswept_calm.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-twin_cliffs-windswept_calm.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-twin_cliffs-windswept_calm.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-twin_cliffs-windswept_calm.png)
 
 Two chalk masses frame open water, with a small natural bridge low on the left and a high overhang on the right.
 
@@ -265,7 +267,7 @@ Two chalk masses frame open water, with a small natural bridge low on the left a
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-twin_inlet-quiet_distance.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-twin_inlet-quiet_distance.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-twin_inlet-quiet_distance.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-twin_inlet-quiet_distance.png)
 
 A low bridge-like shelf at left faces a tall stepped chalk cliff with a single large opening near its foot.
 
@@ -275,7 +277,7 @@ A low bridge-like shelf at left faces a tall stepped chalk cliff with a single l
 
 **Stormcut Chalk**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-undercut_shelves-muted_calm.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/stormcut_chalk-undercut_shelves-muted_calm.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-undercut_shelves-muted_calm.png" alt="Stormcut Chalk" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/stormcut_chalk-undercut_shelves-muted_calm.png)
 
 A blunt, horizontally banded cliff overhangs small cave mouths and a shallow pool.
 
@@ -285,7 +287,7 @@ A blunt, horizontally banded cliff overhangs small cave mouths and a shallow poo
 
 **Windgrass Tidal Flats**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/windgrass_tidal_flats-grassy_inlet-soft_overcast.png" alt="Windgrass Tidal Flats" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/windgrass_tidal_flats-grassy_inlet-soft_overcast.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/windgrass_tidal_flats-grassy_inlet-soft_overcast.png" alt="Windgrass Tidal Flats" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/windgrass_tidal_flats-grassy_inlet-soft_overcast.png)
 
 Low grassy terraces, small caves and shallow water form a sparse marsh beneath layered clouds.
 
@@ -295,7 +297,7 @@ Low grassy terraces, small caves and shallow water form a sparse marsh beneath l
 
 **Windgrass Tidal Flats**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/windgrass_tidal_flats-marsh_shelves-gray_tranquillity.png" alt="Windgrass Tidal Flats" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/windgrass_tidal_flats-marsh_shelves-gray_tranquillity.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/windgrass_tidal_flats-marsh_shelves-gray_tranquillity.png" alt="Windgrass Tidal Flats" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/windgrass_tidal_flats-marsh_shelves-gray_tranquillity.png)
 
 Layered grassy banks descend toward pools and a low arch, with a short ladder on the right-hand shelf.
 
@@ -305,7 +307,7 @@ Layered grassy banks descend toward pools and a low arch, with a short ladder on
 
 **Windgrass Tidal Flats**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/windgrass_tidal_flats-reed_flats-windswept_hush.png" alt="Windgrass Tidal Flats" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/coastal/windgrass_tidal_flats-reed_flats-windswept_hush.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/windgrass_tidal_flats-reed_flats-windswept_hush.png" alt="Windgrass Tidal Flats" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/coastal/windgrass_tidal_flats-reed_flats-windswept_hush.png)
 
 A broad shallow marsh stretches between low root-and-stone shelves with a few grasses and small openings.
 

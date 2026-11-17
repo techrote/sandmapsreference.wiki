@@ -1,11 +1,13 @@
 # Ruins
+
+Batch 1 historical classification. [Current gallery](https://techrote.github.io/sandmapsreference/).
 [Search within this category](https://techrote.github.io/sandmapsreference/?theme=ruins)
 
 ### image-0205
 
 **Alpine Guardian**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/alpine_guardian-alpine_granite_guardian-austere_awe.png" alt="Alpine Guardian" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/alpine_guardian-alpine_granite_guardian-austere_awe.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/alpine_guardian-alpine_granite_guardian-austere_awe.png" alt="Alpine Guardian" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/alpine_guardian-alpine_granite_guardian-austere_awe.png)
 
 Alpine granite guardian carved into a steep cliff above a cold valley.
 
@@ -15,7 +17,7 @@ Alpine granite guardian carved into a steep cliff above a cold valley.
 
 **Alpine Guardian**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/alpine_guardian-snow_cliff_temple-cold_grandeur.png" alt="Alpine Guardian" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/alpine_guardian-snow_cliff_temple-cold_grandeur.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/alpine_guardian-snow_cliff_temple-cold_grandeur.png" alt="Alpine Guardian" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/alpine_guardian-snow_cliff_temple-cold_grandeur.png)
 
 A snow-covered temple façade is built into a pale cliff beneath tall mountain peaks.
 
@@ -25,7 +27,7 @@ A snow-covered temple façade is built into a pale cliff beneath tall mountain p
 
 **Ancient Overgrown Cistern Ruins**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/ancient_overgrown_cistern_ruins-overgrown_cistern-humid_decay.png" alt="Ancient Overgrown Cistern Ruins" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/ancient_overgrown_cistern_ruins-overgrown_cistern-humid_decay.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/ancient_overgrown_cistern_ruins-overgrown_cistern-humid_decay.png" alt="Ancient Overgrown Cistern Ruins" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/ancient_overgrown_cistern_ruins-overgrown_cistern-humid_decay.png)
 
 A vine-covered rectangular reservoir with a high retaining wall holds still green water beneath a tree canopy.
 
@@ -35,7 +37,7 @@ A vine-covered rectangular reservoir with a high retaining wall holds still gree
 
 **Autumn Stone Causeways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/autumn_stone_causeways-basalt_causeway-somber_distance.png" alt="Autumn Stone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/autumn_stone_causeways-basalt_causeway-somber_distance.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/autumn_stone_causeways-basalt_causeway-somber_distance.png" alt="Autumn Stone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/autumn_stone_causeways-basalt_causeway-somber_distance.png)
 
 A low, fractured stone bridge crosses a gray rocky canyon beneath a cloudy blue sky.
 
@@ -45,7 +47,7 @@ A low, fractured stone bridge crosses a gray rocky canyon beneath a cloudy blue 
 
 **Autumn Stone Causeways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/autumn_stone_causeways-broken_causeway-gray_melancholy.png" alt="Autumn Stone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/autumn_stone_causeways-broken_causeway-gray_melancholy.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/autumn_stone_causeways-broken_causeway-gray_melancholy.png" alt="Autumn Stone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/autumn_stone_causeways-broken_causeway-gray_melancholy.png)
 
 A ruined stone bridge crosses a rocky canyon beneath sparse autumn trees and distant hills.
 
@@ -55,7 +57,7 @@ A ruined stone bridge crosses a rocky canyon beneath sparse autumn trees and dis
 
 **Autumn Stone Causeways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/autumn_stone_causeways-stone_causeway-stormy_remoteness.png" alt="Autumn Stone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/autumn_stone_causeways-stone_causeway-stormy_remoteness.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/autumn_stone_causeways-stone_causeway-stormy_remoteness.png" alt="Autumn Stone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/autumn_stone_causeways-stone_causeway-stormy_remoteness.png)
 
 A long gray masonry bridge spans a deep rocky gorge between sparse ruins and autumn trees.
 
@@ -65,7 +67,7 @@ A long gray masonry bridge spans a deep rocky gorge between sparse ruins and aut
 
 **Autumn Stone Causeways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/autumn_stone_causeways-tiered_bridges-overcast_dread.png" alt="Autumn Stone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/autumn_stone_causeways-tiered_bridges-overcast_dread.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/autumn_stone_causeways-tiered_bridges-overcast_dread.png" alt="Autumn Stone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/autumn_stone_causeways-tiered_bridges-overcast_dread.png)
 
 Two parallel stone causeways cross a dark gorge beneath sparse trees and gray cloud.
 
@@ -75,7 +77,7 @@ Two parallel stone causeways cross a dark gorge beneath sparse trees and gray cl
 
 **Frostfall Galleries**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/frostfall_galleries-frozen_aqueduct-winter_silence.png" alt="Frostfall Galleries" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/frostfall_galleries-frozen_aqueduct-winter_silence.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/frostfall_galleries-frozen_aqueduct-winter_silence.png" alt="Frostfall Galleries" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/frostfall_galleries-frozen_aqueduct-winter_silence.png)
 
 A symmetrical stone complex frames a central frozen waterfall beneath a snowy ruin skyline.
 
@@ -85,7 +87,7 @@ A symmetrical stone complex frames a central frozen waterfall beneath a snowy ru
 
 **Frostfall Galleries**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/frostfall_galleries-icefall_ruins-cold_grandeur.png" alt="Frostfall Galleries" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/frostfall_galleries-icefall_ruins-cold_grandeur.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/frostfall_galleries-icefall_ruins-cold_grandeur.png" alt="Frostfall Galleries" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/frostfall_galleries-icefall_ruins-cold_grandeur.png)
 
 Snow-covered stone galleries flank a tall frozen waterfall dropping into a deep central chasm.
 
@@ -95,7 +97,7 @@ Snow-covered stone galleries flank a tall frozen waterfall dropping into a deep 
 
 **Gothic Sunset Causeway**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/gothic_sunset_causeway-gothic_canyon_bridge-solemn_grandeur.png" alt="Gothic Sunset Causeway" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/gothic_sunset_causeway-gothic_canyon_bridge-solemn_grandeur.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/gothic_sunset_causeway-gothic_canyon_bridge-solemn_grandeur.png" alt="Gothic Sunset Causeway" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/gothic_sunset_causeway-gothic_canyon_bridge-solemn_grandeur.png)
 
 Gothic canyon bridge and stone structures include a vivid stained-glass feature.
 
@@ -105,7 +107,7 @@ Gothic canyon bridge and stone structures include a vivid stained-glass feature.
 
 **Gothic Sunset Causeway**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/gothic_sunset_causeway-gothic_causeway-solemn_grandeur.png" alt="Gothic Sunset Causeway" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/gothic_sunset_causeway-gothic_causeway-solemn_grandeur.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/gothic_sunset_causeway-gothic_causeway-solemn_grandeur.png" alt="Gothic Sunset Causeway" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/gothic_sunset_causeway-gothic_causeway-solemn_grandeur.png)
 
 Gothic stone causeway and arches silhouetted against sunset.
 
@@ -115,7 +117,7 @@ Gothic stone causeway and arches silhouetted against sunset.
 
 **Mosswater Archways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-cavern_causeway-quiet_wonder.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-cavern_causeway-quiet_wonder.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-cavern_causeway-quiet_wonder.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-cavern_causeway-quiet_wonder.png)
 
 A green-stone causeway and broken arches bridge a blue-green cavern, with a ladder and side stairs.
 
@@ -125,7 +127,7 @@ A green-stone causeway and broken arches bridge a blue-green cavern, with a ladd
 
 **Mosswater Archways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-cavern_terraces-quiet_decay.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-cavern_terraces-quiet_decay.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-cavern_terraces-quiet_decay.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-cavern_terraces-quiet_decay.png)
 
 Broken mossy galleries and stairs surround an open blue cavern, with a tall ladder connecting right-side levels.
 
@@ -135,7 +137,7 @@ Broken mossy galleries and stairs surround an open blue cavern, with a tall ladd
 
 **Mosswater Archways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-mossy_aqueduct-verdant_calm.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-mossy_aqueduct-verdant_calm.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-mossy_aqueduct-verdant_calm.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-mossy_aqueduct-verdant_calm.png)
 
 Moss-covered stone causeways and arches cross a pale blue cavern opening, with ladders linking the upper and lower paths.
 
@@ -145,7 +147,7 @@ Moss-covered stone causeways and arches cross a pale blue cavern opening, with l
 
 **Mosswater Archways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-mossy_temple-verdant_hush.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-mossy_temple-verdant_hush.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-mossy_temple-verdant_hush.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-mossy_temple-verdant_hush.png)
 
 A sequence of green-topped stone platforms, stairs, and archways forms a route across a shadowed cave.
 
@@ -155,7 +157,7 @@ A sequence of green-topped stone platforms, stairs, and archways forms a route a
 
 **Mosswater Archways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-rooted_temple-overgrown_stillness.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-rooted_temple-overgrown_stillness.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-rooted_temple-overgrown_stillness.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-rooted_temple-overgrown_stillness.png)
 
 A tree and broken stone arches border a two-level ruin crossing with a ladder over a dark blue hollow.
 
@@ -165,7 +167,7 @@ A tree and broken stone arches border a two-level ruin crossing with a ladder ov
 
 **Mosswater Archways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-ruined_aqueduct-humid_solitude.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-ruined_aqueduct-humid_solitude.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-ruined_aqueduct-humid_solitude.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-ruined_aqueduct-humid_solitude.png)
 
 Moss-covered bridges, arches, and ladders cross a deep dark cavern between opposing stone ledges.
 
@@ -175,7 +177,7 @@ Moss-covered bridges, arches, and ladders cross a deep dark cavern between oppos
 
 **Mosswater Archways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-ruined_archways-cool_ruin.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-ruined_archways-cool_ruin.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-ruined_archways-cool_ruin.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-ruined_archways-cool_ruin.png)
 
 Pale mossy arches and linked stone paths cross a broad blue cavern window, with a ladder at the right.
 
@@ -185,7 +187,7 @@ Pale mossy arches and linked stone paths cross a broad blue cavern window, with 
 
 **Mosswater Archways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-waterfall_temple-cool_melancholy.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mosswater_archways-waterfall_temple-cool_melancholy.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-waterfall_temple-cool_melancholy.png" alt="Mosswater Archways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mosswater_archways-waterfall_temple-cool_melancholy.png)
 
 Mossy temple ledges and stairs flank a deep waterfall shaft, with a high arch and laddered route at the right.
 
@@ -195,7 +197,7 @@ Mossy temple ledges and stairs flank a deep waterfall shaft, with a high arch an
 
 **Mossy Ruins Beneath Mountain**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mossy_ruins_beneath_mountain-mountain_aqueduct-clear_melancholy.png" alt="Mossy Ruins Beneath Mountain" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mossy_ruins_beneath_mountain-mountain_aqueduct-clear_melancholy.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mossy_ruins_beneath_mountain-mountain_aqueduct-clear_melancholy.png" alt="Mossy Ruins Beneath Mountain" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mossy_ruins_beneath_mountain-mountain_aqueduct-clear_melancholy.png)
 
 Broken stone arches and green platforms span a high valley before snow-tipped mountains.
 
@@ -205,7 +207,7 @@ Broken stone arches and green platforms span a high valley before snow-tipped mo
 
 **Mountain Cloisters**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mountain_cloisters-cliffside_necropolis-somber_elevation.png" alt="Mountain Cloisters" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mountain_cloisters-cliffside_necropolis-somber_elevation.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mountain_cloisters-cliffside_necropolis-somber_elevation.png" alt="Mountain Cloisters" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mountain_cloisters-cliffside_necropolis-somber_elevation.png)
 
 A broken stone bridge joins rocky cliffs with sparse ruins above a misty mountain valley.
 
@@ -215,7 +217,7 @@ A broken stone bridge joins rocky cliffs with sparse ruins above a misty mountai
 
 **Mountain Cloisters**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mountain_cloisters-mountain_cloister-quiet_elevation.png" alt="Mountain Cloisters" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mountain_cloisters-mountain_cloister-quiet_elevation.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mountain_cloisters-mountain_cloister-quiet_elevation.png" alt="Mountain Cloisters" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mountain_cloisters-mountain_cloister-quiet_elevation.png)
 
 A weathered building and stacked terraces cling to a steep mountain face above an open valley.
 
@@ -225,7 +227,7 @@ A weathered building and stacked terraces cling to a steep mountain face above a
 
 **Mountain Cloisters**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mountain_cloisters-mountain_ruin-clear_solitude.png" alt="Mountain Cloisters" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/mountain_cloisters-mountain_ruin-clear_solitude.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mountain_cloisters-mountain_ruin-clear_solitude.png" alt="Mountain Cloisters" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/mountain_cloisters-mountain_ruin-clear_solitude.png)
 
 A multi-story stone building is set into a sheer cliff above a narrow grassy ledge.
 
@@ -235,7 +237,7 @@ A multi-story stone building is set into a sheer cliff above a narrow grassy led
 
 **Overgrown Aqueduct At Sunset**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/overgrown_aqueduct_at_sunset-autumn_aqueduct-golden_melancholy.png" alt="Overgrown Aqueduct At Sunset" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/overgrown_aqueduct_at_sunset-autumn_aqueduct-golden_melancholy.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/overgrown_aqueduct_at_sunset-autumn_aqueduct-golden_melancholy.png" alt="Overgrown Aqueduct At Sunset" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/overgrown_aqueduct_at_sunset-autumn_aqueduct-golden_melancholy.png)
 
 A warm autumn ravine with a monumental stone face and bridges frames a distant mountain sunset.
 
@@ -245,7 +247,7 @@ A warm autumn ravine with a monumental stone face and bridges frames a distant m
 
 **Overgrown Gorge**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/overgrown_gorge-overgrown_gorge-bright_remoteness.png" alt="Overgrown Gorge" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/overgrown_gorge-overgrown_gorge-bright_remoteness.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/overgrown_gorge-overgrown_gorge-bright_remoteness.png" alt="Overgrown Gorge" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/overgrown_gorge-overgrown_gorge-bright_remoteness.png)
 
 Mossy tree-topped cliffs and a small natural arch frame a deep blue-green valley.
 
@@ -255,7 +257,7 @@ Mossy tree-topped cliffs and a small natural arch frame a deep blue-green valley
 
 **Overgrown Jungle Ruins And**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/overgrown_jungle_ruins_and-jungle_sanctuary-humid_wonder.png" alt="Overgrown Jungle Ruins And" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/overgrown_jungle_ruins_and-jungle_sanctuary-humid_wonder.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/overgrown_jungle_ruins_and-jungle_sanctuary-humid_wonder.png" alt="Overgrown Jungle Ruins And" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/overgrown_jungle_ruins_and-jungle_sanctuary-humid_wonder.png)
 
 A vine-covered temple and root-filled stone arch frame a blue-green waterfall in a dense jungle.
 
@@ -265,7 +267,7 @@ A vine-covered temple and root-filled stone arch frame a blue-green waterfall in
 
 **Overgrown Ruins In Mist**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/overgrown_ruins_in_mist-misty_aqueduct-quiet_mystery.png" alt="Overgrown Ruins In Mist" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/overgrown_ruins_in_mist-misty_aqueduct-quiet_mystery.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/overgrown_ruins_in_mist-misty_aqueduct-quiet_mystery.png" alt="Overgrown Ruins In Mist" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/overgrown_ruins_in_mist-misty_aqueduct-quiet_mystery.png)
 
 Vines and moss overtake a broad stone arch and small buildings above a still pool in green mist.
 
@@ -275,7 +277,7 @@ Vines and moss overtake a broad stone arch and small buildings above a still poo
 
 **Red Sandstone Burial Well**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/red_sandstone_burial_well-sandstone_guardian-ancient_awe.png" alt="Red Sandstone Burial Well" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/red_sandstone_burial_well-sandstone_guardian-ancient_awe.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/red_sandstone_burial_well-sandstone_guardian-ancient_awe.png" alt="Red Sandstone Burial Well" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/red_sandstone_burial_well-sandstone_guardian-ancient_awe.png)
 
 Red-orange sandstone guardian head and carved ruins dominate a dry ravine.
 
@@ -285,7 +287,7 @@ Red-orange sandstone guardian head and carved ruins dominate a dry ravine.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-cliffside_guardian-ancient_awe.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-cliffside_guardian-ancient_awe.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-cliffside_guardian-ancient_awe.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-cliffside_guardian-ancient_awe.png)
 
 Guardian-carved cliffside ruins rise above a dense jungle slope.
 
@@ -295,7 +297,7 @@ Guardian-carved cliffside ruins rise above a dense jungle slope.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-green_face_temple-ancient_awe.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-green_face_temple-ancient_awe.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-green_face_temple-ancient_awe.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-green_face_temple-ancient_awe.png)
 
 Green temple facade carries a large carved face above the entrance.
 
@@ -305,7 +307,7 @@ Green temple facade carries a large carved face above the entrance.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-guardian_chasm-overgrown_awe.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-guardian_chasm-overgrown_awe.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-guardian_chasm-overgrown_awe.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-guardian_chasm-overgrown_awe.png)
 
 Stone guardian structures frame a deep vegetation-filled chasm.
 
@@ -315,7 +317,7 @@ Stone guardian structures frame a deep vegetation-filled chasm.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-guardian_sanctuary-overgrown_awe.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-guardian_sanctuary-overgrown_awe.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-guardian_sanctuary-overgrown_awe.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-guardian_sanctuary-overgrown_awe.png)
 
 Jungle sanctuary with a monumental guardian figure framed by vegetation.
 
@@ -325,7 +327,7 @@ Jungle sanctuary with a monumental guardian figure framed by vegetation.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-jungle_guardian-humid_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-jungle_guardian-humid_mystery.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-jungle_guardian-humid_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-jungle_guardian-humid_mystery.png)
 
 Mossy red-brick jungle temple terraces and roots frame a misty forest opening, with a carved stone guardian in the right wall.
 
@@ -335,7 +337,7 @@ Mossy red-brick jungle temple terraces and roots frame a misty forest opening, w
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-jungle_head_temple-ancient_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-jungle_head_temple-ancient_mystery.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-jungle_head_temple-ancient_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-jungle_head_temple-ancient_mystery.png)
 
 Carved stone head is built into a dense jungle temple facade.
 
@@ -345,7 +347,7 @@ Carved stone head is built into a dense jungle temple facade.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-moss_guardian-overgrown_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-moss_guardian-overgrown_mystery.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-moss_guardian-overgrown_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-moss_guardian-overgrown_mystery.png)
 
 Mossbound guardian form overlooks a narrow green ravine.
 
@@ -355,7 +357,7 @@ Mossbound guardian form overlooks a narrow green ravine.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-moss_guardian2-overgrown_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-moss_guardian2-overgrown_mystery.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-moss_guardian2-overgrown_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-moss_guardian2-overgrown_mystery.png)
 
 Moss-covered guardian form overlooks a narrow green ravine.
 
@@ -365,7 +367,7 @@ Moss-covered guardian form overlooks a narrow green ravine.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-moss_sentinel-overgrown_dread.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-moss_sentinel-overgrown_dread.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-moss_sentinel-overgrown_dread.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-moss_sentinel-overgrown_dread.png)
 
 Dark mossy sentinel stands in the center of a green valley.
 
@@ -375,7 +377,7 @@ Dark mossy sentinel stands in the center of a green valley.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-rootbound_guardian-ancient_awe.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-rootbound_guardian-ancient_awe.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-rootbound_guardian-ancient_awe.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-rootbound_guardian-ancient_awe.png)
 
 Root-covered guardian sanctuary with monumental carved stone forms.
 
@@ -385,7 +387,7 @@ Root-covered guardian sanctuary with monumental carved stone forms.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-rootbound_necropolis-solemn_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-rootbound_necropolis-solemn_mystery.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-rootbound_necropolis-solemn_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-rootbound_necropolis-solemn_mystery.png)
 
 Tree roots overtake a guardian necropolis of stepped stone structures.
 
@@ -395,7 +397,7 @@ Tree roots overtake a guardian necropolis of stepped stone structures.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-rootbound_temple-overgrown_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-rootbound_temple-overgrown_mystery.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-rootbound_temple-overgrown_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-rootbound_temple-overgrown_mystery.png)
 
 Jungle temple ruins surround a large exposed root and open courtyard.
 
@@ -405,7 +407,7 @@ Jungle temple ruins surround a large exposed root and open courtyard.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-sentinel_terrace-solemn_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-sentinel_terrace-solemn_mystery.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-sentinel_terrace-solemn_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-sentinel_terrace-solemn_mystery.png)
 
 Jungle sentinel overlooks a tiered funerary terrace.
 
@@ -415,7 +417,7 @@ Jungle sentinel overlooks a tiered funerary terrace.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-serpent_ruins-overgrown_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-serpent_ruins-overgrown_mystery.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-serpent_ruins-overgrown_mystery.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-serpent_ruins-overgrown_mystery.png)
 
 Serpentine carved ruins wind through a green overgrown site.
 
@@ -425,7 +427,7 @@ Serpentine carved ruins wind through a green overgrown site.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-twin_ravine_temples-suspended_tension.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-twin_ravine_temples-suspended_tension.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-twin_ravine_temples-suspended_tension.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-twin_ravine_temples-suspended_tension.png)
 
 Two opposing temples face across a deep ravine linked by a root bridge.
 
@@ -435,7 +437,7 @@ Two opposing temples face across a deep ravine linked by a root bridge.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-verdant_sanctuary-overgrown_awe.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-verdant_sanctuary-overgrown_awe.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-verdant_sanctuary-overgrown_awe.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-verdant_sanctuary-overgrown_awe.png)
 
 Verdant sanctuary spaces are arranged around a central guardian.
 
@@ -445,7 +447,7 @@ Verdant sanctuary spaces are arranged around a central guardian.
 
 **Rootbound Guardians**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-water_guardian_terraces-overgrown_calm.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/rootbound_guardians-water_guardian_terraces-overgrown_calm.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-water_guardian_terraces-overgrown_calm.png" alt="Rootbound Guardians" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/rootbound_guardians-water_guardian_terraces-overgrown_calm.png)
 
 Guardian terraces descend toward water among dense green growth.
 
@@ -455,7 +457,7 @@ Guardian terraces descend toward water among dense green growth.
 
 **Snowbound Tuff Plaza**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/snowbound_tuff_plaza-snow_tuff_plaza-solemn_cold.png" alt="Snowbound Tuff Plaza" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/snowbound_tuff_plaza-snow_tuff_plaza-solemn_cold.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/snowbound_tuff_plaza-snow_tuff_plaza-solemn_cold.png" alt="Snowbound Tuff Plaza" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/snowbound_tuff_plaza-snow_tuff_plaza-solemn_cold.png)
 
 Snow-covered tuff funerary plaza framed by pale stone structures.
 
@@ -465,7 +467,7 @@ Snow-covered tuff funerary plaza framed by pale stone structures.
 
 **Snowbound Tuff Plaza**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/snowbound_tuff_plaza-snowbound_arch-winter_silence.png" alt="Snowbound Tuff Plaza" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/snowbound_tuff_plaza-snowbound_arch-winter_silence.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/snowbound_tuff_plaza-snowbound_arch-winter_silence.png" alt="Snowbound Tuff Plaza" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/snowbound_tuff_plaza-snowbound_arch-winter_silence.png)
 
 A snowy stone arch and small megalithic ruins cross a pale ravine beneath a violet winter sky.
 
@@ -475,7 +477,7 @@ A snowy stone arch and small megalithic ruins cross a pale ravine beneath a viol
 
 **Snowbound Tuff Plaza**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/snowbound_tuff_plaza-snowy_tuff_court-solemn_cold.png" alt="Snowbound Tuff Plaza" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/snowbound_tuff_plaza-snowy_tuff_court-solemn_cold.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/snowbound_tuff_plaza-snowy_tuff_court-solemn_cold.png" alt="Snowbound Tuff Plaza" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/snowbound_tuff_plaza-snowy_tuff_court-solemn_cold.png)
 
 Snowy tuff plaza with broad carved stone forms and an open central space.
 
@@ -485,7 +487,7 @@ Snowy tuff plaza with broad carved stone forms and an open central space.
 
 **Snowbound Tuff Plaza**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/snowbound_tuff_plaza-violet_snowpass-winter_melancholy.png" alt="Snowbound Tuff Plaza" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/snowbound_tuff_plaza-violet_snowpass-winter_melancholy.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/snowbound_tuff_plaza-violet_snowpass-winter_melancholy.png" alt="Snowbound Tuff Plaza" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/snowbound_tuff_plaza-violet_snowpass-winter_melancholy.png)
 
 A purple-lit snowy canyon contains a stone arch, ruined towers and a broad pale passage.
 
@@ -495,7 +497,7 @@ A purple-lit snowy canyon contains a stone arch, ruined towers and a broad pale 
 
 **Sunlit Root Shrine**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/sunlit_root_shrine-guardian_root_bridge-sunlit_reverie.png" alt="Sunlit Root Shrine" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/sunlit_root_shrine-guardian_root_bridge-sunlit_reverie.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/sunlit_root_shrine-guardian_root_bridge-sunlit_reverie.png" alt="Sunlit Root Shrine" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/sunlit_root_shrine-guardian_root_bridge-sunlit_reverie.png)
 
 Pale stone terraces, a carved guardian face and a rooted bridge frame a bright open canyon.
 
@@ -505,7 +507,7 @@ Pale stone terraces, a carved guardian face and a rooted bridge frame a bright o
 
 **Sunset Ruin Bridge**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/sunset_ruin_bridge-sunset_ruin_bridge-warm_mystery.png" alt="Sunset Ruin Bridge" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/sunset_ruin_bridge-sunset_ruin_bridge-warm_mystery.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/sunset_ruin_bridge-sunset_ruin_bridge-warm_mystery.png" alt="Sunset Ruin Bridge" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/sunset_ruin_bridge-sunset_ruin_bridge-warm_mystery.png)
 
 Sunset jungle ruins with stone arches and connected elevated bridges.
 
@@ -515,7 +517,7 @@ Sunset jungle ruins with stone arches and connected elevated bridges.
 
 **Sunstone Causeways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/sunstone_causeways-autumn_bridge-wistful_open_air.png" alt="Sunstone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/sunstone_causeways-autumn_bridge-wistful_open_air.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/sunstone_causeways-autumn_bridge-wistful_open_air.png" alt="Sunstone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/sunstone_causeways-autumn_bridge-wistful_open_air.png)
 
 A long ancient bridge spans an autumn canyon between a carved cliff face and a distant ruin.
 
@@ -525,7 +527,7 @@ A long ancient bridge spans an autumn canyon between a carved cliff face and a d
 
 **Sunstone Causeways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/sunstone_causeways-cliffside_causeway-golden_solitude.png" alt="Sunstone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/sunstone_causeways-cliffside_causeway-golden_solitude.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/sunstone_causeways-cliffside_causeway-golden_solitude.png" alt="Sunstone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/sunstone_causeways-cliffside_causeway-golden_solitude.png)
 
 A long stone bridge spans a pale canyon from a cliff bearing a monumental carved face.
 
@@ -535,7 +537,7 @@ A long stone bridge spans a pale canyon from a cliff bearing a monumental carved
 
 **Sunstone Causeways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/sunstone_causeways-face_cut_canyon-ancient_silence.png" alt="Sunstone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/sunstone_causeways-face_cut_canyon-ancient_silence.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/sunstone_causeways-face_cut_canyon-ancient_silence.png" alt="Sunstone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/sunstone_causeways-face_cut_canyon-ancient_silence.png)
 
 An enormous carved face and terraced ruins overlook a deep, sunlit sandstone canyon.
 
@@ -545,7 +547,7 @@ An enormous carved face and terraced ruins overlook a deep, sunlit sandstone can
 
 **Sunstone Causeways**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/sunstone_causeways-golden_causeway-quiet_grandeur.png" alt="Sunstone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/sunstone_causeways-golden_causeway-quiet_grandeur.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/sunstone_causeways-golden_causeway-quiet_grandeur.png" alt="Sunstone Causeways" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/sunstone_causeways-golden_causeway-quiet_grandeur.png)
 
 A weathered bridge and terraced ruins cross an ochre canyon from a carved stone headland.
 
@@ -555,7 +557,7 @@ A weathered bridge and terraced ruins cross an ochre canyon from a carved stone 
 
 **Verdant Aqueducts**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/verdant_aqueducts-aqueduct_sanctuary-melancholic_wonder.png" alt="Verdant Aqueducts" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/verdant_aqueducts-aqueduct_sanctuary-melancholic_wonder.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/verdant_aqueducts-aqueduct_sanctuary-melancholic_wonder.png" alt="Verdant Aqueducts" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/verdant_aqueducts-aqueduct_sanctuary-melancholic_wonder.png)
 
 An overgrown stone aqueduct and tall statue overlook stepped waterfalls and turquoise pools.
 
@@ -565,7 +567,7 @@ An overgrown stone aqueduct and tall statue overlook stepped waterfalls and turq
 
 **Verdant Aqueducts**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/verdant_aqueducts-mossy_cisterns-humid_tranquillity.png" alt="Verdant Aqueducts" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/verdant_aqueducts-mossy_cisterns-humid_tranquillity.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/verdant_aqueducts-mossy_cisterns-humid_tranquillity.png" alt="Verdant Aqueducts" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/verdant_aqueducts-mossy_cisterns-humid_tranquillity.png)
 
 A high, tiered ruin with a statue, bridges and several falls empties into a turquoise basin.
 
@@ -575,7 +577,7 @@ A high, tiered ruin with a statue, bridges and several falls empties into a turq
 
 **Verdant Aqueducts**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/verdant_aqueducts-mossy_waterworks-humid_decay.png" alt="Verdant Aqueducts" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/verdant_aqueducts-mossy_waterworks-humid_decay.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/verdant_aqueducts-mossy_waterworks-humid_decay.png" alt="Verdant Aqueducts" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/verdant_aqueducts-mossy_waterworks-humid_decay.png)
 
 A dense, multi-level stone complex with aqueduct arches and pools is overtaken by moss and vines.
 
@@ -585,7 +587,7 @@ A dense, multi-level stone complex with aqueduct arches and pools is overtaken b
 
 **Verdant Aqueducts**
 
-[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/verdant_aqueducts-waterfall_aqueduct-lush_abundance.png" alt="Verdant Aqueducts" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/main/ruins/verdant_aqueducts-waterfall_aqueduct-lush_abundance.png)
+[<img src="https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/verdant_aqueducts-waterfall_aqueduct-lush_abundance.png" alt="Verdant Aqueducts" width="320">](https://raw.githubusercontent.com/techrote/sandmapsreference/e7bface04231e86c10ed894004cc344f73d12c36/ruins/verdant_aqueducts-waterfall_aqueduct-lush_abundance.png)
 
 Vine-covered stone arches and balconies surround a bright pool and a tall waterfall beneath trees.
 
